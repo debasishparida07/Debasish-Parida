@@ -45,8 +45,8 @@ Currently, I am exploring the fundamentals of AI/ML and improving my programming
 ---
 
 📫 Connect with Me
-- 🔗 GitHub: https://github.com/debasishparida2007-collab 
-- 💼 LinkedIn: linkedin.com/in/debasishparida07
+- 🔗 GitHub: https://github.com/debasishparida07 
+- 💼 LinkedIn: linkedin.com/in/debasishparida
 
 ---
 
